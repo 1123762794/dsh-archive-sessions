@@ -1,0 +1,8 @@
+# dsh-archive-sessions — bundle patch: one plugin row loading both halves.
+# host half registers POST /archive-do, POST /archive-restore, GET /archive-preview;
+# client half registers the "归档会话" settings page. The row id stays
+# `dsh-archive-sessions`; the client-module graph id (package name) is
+# `dsh-archive-sessions`.
+- insert:
+    - id: dsh-archive-sessions
+      name: dsh-archive-sessions
